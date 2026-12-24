@@ -58,3 +58,9 @@ Before a real restaurant goes live:
 Designed and developed by [Technolectual](https://technolectual.net) and [Sushyant Watkinson](https://sushyant.com).
 
 Fonts: Oleo Script and Hanken Grotesk, under the SIL Open Font License 1.1. Both licences are in `fonts/`.
+
+## Licence
+
+Free for personal and commercial sites, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may use, change and share it.
+
+In return, keep the credit in the footer, with its links to Technolectual and Sushyant Watkinson, and say so if you changed the theme. The full text is in `LICENSE`. The two fonts keep their own licence.
