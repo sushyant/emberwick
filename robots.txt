@@ -1,0 +1,4 @@
+# Emberwick theme by Sushyant John Watkinson, https://sushyant.com
+User-agent: *
+Allow: /
+Sitemap: https://sushyant.github.io/emberwick/sitemap.xml

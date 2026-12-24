@@ -1,0 +1,9 @@
+/* AUTHOR */
+Design and code: Sushyant John Watkinson
+Website: https://sushyant.com
+Studio: Technolectual, https://technolectual.net
+Location: United Kingdom
+
+/* THEME */
+Emberwick 1.0, a restaurant website theme built with Astro
+Fonts: Oleo Script and Hanken Grotesk, SIL Open Font License 1.1
